@@ -1,4 +1,4 @@
-# threat-intel
+# Threat Intel
 
 Curated, open-source threat intelligence for defensive use — starting with **IOC watchlists** ready to drop into Microsoft Sentinel (unified SecOps portal) or any threat-intelligence platform.
 
