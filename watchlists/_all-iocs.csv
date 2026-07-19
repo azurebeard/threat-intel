@@ -1,0 +1,22 @@
+Indicator,IndicatorType,Threat,Context,MitreTTP,Source,FirstSeen
+0f9574dc38e5c34a31153f0bcc603c6ec29cb3bf65c3d25380dbe86d42573141,SHA256,Spirals,Spirals ransomware / tooling,T1486,Symantec,2026-06-16
+4cab935d0ec400059a3fcdc95b6623efdd51a61dff401fba8d5da244cc2de649,SHA256,Spirals,Spirals ransomware / tooling,T1486,Symantec,2026-06-16
+7f0d49b11d0a3697685622ce510c570199bf2dc76515b3f9a6b6735de8c9134b,SHA256,Spirals,Spirals ransomware / tooling,T1486,Symantec,2026-06-16
+83a7e51f3787ac5a8a9884edd0a58ddbef380969aa6529d282a461a1a614a892,SHA256,Spirals,Spirals ransomware / tooling,T1486,Symantec,2026-06-16
+84b9a9a1668145df04faa3d0e118e2f0acbebd3d9d260baf3a355b44c815c22d,SHA256,Spirals,Spirals ransomware / tooling,T1486,Symantec,2026-06-16
+862a3ca7e944ccf0ff3a6d556b34faade4b68343015c35a014a43725ac14a2a1,SHA256,Spirals,Spirals ransomware / tooling,T1486,Symantec,2026-06-16
+b5d598b00cc3a28cabc5812d9f762819334614bae452db4e7f23eefe7b081556,SHA256,Spirals,Spirals ransomware / tooling,T1486,Symantec,2026-06-16
+185.141.216.194,IPv4,Spirals,Payload staging / C2 host,T1105,Symantec,2026-06-16
+http://185.141.216.194/cd.jpg,URL,Spirals,Payload staging URL,T1105,Symantec,2026-06-16
+http://185.141.216.194/cd.zip,URL,Spirals,Payload staging URL,T1105,Symantec,2026-06-16
+https://computer.kplus.com/cd.zip,URL,Spirals,Payload staging URL (compromised host),T1105,Symantec,2026-06-16
+https://beta.padmin.com/mybenefits/Templates/cd.zip,URL,Spirals,Payload staging URL (compromised host),T1105,Symantec,2026-06-16
+bitsadmin.exe,FileName,Spirals,Spirals ransomware payload (masquerading),T1036.005,Symantec,2026-06-16
+vbr2116.exe,FileName,Spirals,Spirals ransomware variant,T1486,Symantec,2026-06-16
+revsocks.exe,FileName,Spirals,Reverse SOCKS proxy over port 443,T1090,Symantec,2026-06-16
+tunn.exe,FileName,Spirals,Tunnelling utility,T1572,Symantec,2026-06-16
+chrome.exe,FileName,Spirals,Chisel tunnelling tool (renamed),T1572,Symantec,2026-06-16
+cloudflared-windows-amd64.exe,FileName,Spirals,Cloudflare Tunnel client for covert C2,T1572,Symantec,2026-06-16
+tokens.exe,FileName,Spirals,Token impersonation tool,T1134,Symantec,2026-06-16
+psexec.exe,FileName,Spirals,Mass payload deployment as SYSTEM,T1569.002,Symantec,2026-06-16
+C:\RECOVERY_SECTION.log,FilePath,Spirals,Ransom note drop location,T1486,Symantec,2026-06-16
